@@ -2,15 +2,26 @@
  reloaded documentation
 
 Updated for reloaded 1.0.0
+
+***
 cvars
+***
 Custom_obituaries
+***
 Installation
+***
 Lua
+***
 Statistics / Rankings Terms
+***
 Server Console Commands
+***
 Shrubbot
+***
 Settings file
+***
 General Changes
+***
 
 New for reloaded 1.0.0
 g_adminlevel
